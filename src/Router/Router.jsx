@@ -1,0 +1,41 @@
+import { createBrowserRouter } from "react-router";
+import Root from "../pages/Root/Root";
+import PageNotFound from "../pages/PageNotFound/PageNotFound";
+import Home from "../pages/Home/Home";
+import Apps from "../pages/Apps/Apps";
+import Installation from "../pages/Installation/Installation";
+import AppNotFound from "../pages/AppNotFound/AppNotFound";
+
+const router = createBrowserRouter([
+    {
+        path: "/",
+        Component: Root,
+        errorElement: <PageNotFound></PageNotFound>,
+        children: [
+            {
+                index: true,
+                path: "/",
+                Component: Home
+            },
+            {
+                path: "/apps",
+                Component: Apps
+            },
+            {
+                path: "/installation",
+                Component: Installation
+            },
+            {
+                path: "/error",
+                Component: AppNotFound
+            },
+            {
+                path: "/error404",
+                Component: PageNotFound
+            }
+        ]
+    }
+])
+
+
+export default router;

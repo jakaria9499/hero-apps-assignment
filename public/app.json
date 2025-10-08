@@ -1,0 +1,363 @@
+[
+  {
+    "image": "https://i.ibb.co.com/TBTm3Y0q/Photo-Master.png",
+    "title": "PhotoMaster",
+    "companyName": "PixelWorks",
+    "id": 1,
+    "description": "PhotoMaster is a complete photo editing suite built for both beginners and professionals. With AI-powered filters, object removers, and one-tap lighting corrections, it gives your photos a studio-quality finish in seconds. The app also supports RAW format editing, batch processing, and a vast library of artistic effects. Whether you’re enhancing portraits, adjusting landscapes, or creating social media visuals, PhotoMaster ensures stunning results. It also includes cloud storage integration and preset export features, so you can maintain consistency across your projects.",
+    "size": 56,
+    "reviews": 1298,
+    "ratingAvg": 4.6,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 42 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 310 },
+      { "name": "5 star", "count": 801 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/398T8c0t/FitTrack.png",
+    "title": "FitTrack",
+    "companyName": "Healthify Labs",
+    "id": 2,
+    "description": "FitTrack is your all-in-one fitness assistant designed to track workouts, nutrition, sleep, and mental wellness. It syncs seamlessly with wearables like Fitbit and Apple Watch to monitor real-time activity. FitTrack offers personalized fitness programs, nutrition plans, and guided video workouts for yoga, cardio, and strength training. Its AI coach provides feedback based on your progress, helping you stay motivated and accountable. With built-in goal tracking, community challenges, and detailed analytics, FitTrack is your perfect companion on the road to a healthier lifestyle.",
+    "size": 40,
+    "reviews": 2534,
+    "ratingAvg": 4.3,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 75 },
+      { "name": "2 star", "count": 122 },
+      { "name": "3 star", "count": 340 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1197 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/MDf1fnCF/NoteFlow.jpg",
+    "title": "NoteFlow",
+    "companyName": "IdeaSoft",
+    "id": 3,
+    "description": "NoteFlow brings organization and creativity together in one elegant note-taking platform. It supports handwriting, drawing, audio notes, and rich text formatting. You can categorize, tag, and search notes effortlessly, or sync them across devices for instant access. The app also enables collaboration on shared notebooks, making it perfect for students and professionals alike. Advanced features like offline mode, smart linking, and AI-powered note suggestions ensure that your ideas never get lost. NoteFlow is where productivity meets simplicity.",
+    "size": 24,
+    "reviews": 830,
+    "ratingAvg": 4.1,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 290 },
+      { "name": "5 star", "count": 290 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/S7VnDY3Q/Sound-Beats.png",
+    "title": "SoundBeats",
+    "companyName": "TuneCore",
+    "id": 4,
+    "description": "SoundBeats is your personalized music universe, offering millions of tracks, podcasts, and radio stations. Discover trending hits or explore niche genres curated just for you. The app uses intelligent algorithms to recommend new music based on your listening behavior. With high-fidelity sound, offline listening, and ad-free subscription options, SoundBeats provides an immersive listening experience. Users can also create collaborative playlists, follow artists, and enjoy exclusive live concert streams directly from their devices.",
+    "size": 68,
+    "reviews": 12000,
+    "ratingAvg": 4.8,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/MkQxt65T/TaskHero.png",
+    "title": "TaskHero",
+    "companyName": "ProDev Studio",
+    "id": 5,
+    "description": "TaskHero turns productivity into a game with smart goal tracking, focus timers, and achievement badges. You can organize personal and professional projects using Kanban boards or lists. The app supports team collaboration, progress visualization, and integration with tools like Slack and Google Calendar. Its adaptive reminders and AI suggestions keep you focused while avoiding burnout. Whether managing your daily chores or company-wide objectives, TaskHero keeps your workflow streamlined and efficient.",
+    "size": 32,
+    "reviews": 1760,
+    "ratingAvg": 4.4,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 55 },
+      { "name": "2 star", "count": 88 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 550 },
+      { "name": "5 star", "count": 867 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/sr8PkhZ/MindEase.png",
+    "title": "MindEase",
+    "companyName": "ZenTech",
+    "id": 6,
+    "description": "MindEase is your daily companion for mindfulness and emotional balance. The app provides hundreds of guided meditations, breathing exercises, and mood tracking tools designed by mental health experts. Its AI-powered journaling assistant helps you identify emotional patterns and triggers over time. MindEase also includes sleep stories and relaxing soundscapes for better rest. With personalized daily reminders, streaks, and community challenges, it turns mindfulness into an enjoyable, sustainable habit.",
+    "size": 38,
+    "reviews": 2100,
+    "ratingAvg": 4.7,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 480 },
+      { "name": "5 star", "count": 1375 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/sdP6ztkS/Travel-Mate.png",
+    "title": "TravelMate",
+    "companyName": "WanderLabs",
+    "id": 7,
+    "description": "TravelMate simplifies trip planning by combining flights, hotels, and sightseeing in one app. It helps you design personalized itineraries based on your preferences and budget. Offline maps, local tips, and curated experiences ensure you travel smarter and safer. With built-in language translation, expense tracking, and emergency assistance, TravelMate is the all-in-one companion for explorers. From backpackers to luxury travelers, it’s everything you need to plan unforgettable journeys.",
+    "size": 50,
+    "reviews": 9870,
+    "ratingAvg": 4.5,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 240 },
+      { "name": "2 star", "count": 340 },
+      { "name": "3 star", "count": 870 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 5620 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/bjpxxbhL/Code-Craft.png",
+    "title": "CodeCraft",
+    "companyName": "DevForge",
+    "id": 8,
+    "description": "CodeCraft revolutionizes coding education with project-based learning. It provides interactive tutorials, coding challenges, and instant feedback for languages like Python, JavaScript, and Java. Users can practice building real-world applications directly in the app’s integrated editor. The gamified structure keeps learners motivated through ranks and badges. CodeCraft also includes community forums and mentor sessions for advanced learners looking to refine their skills and collaborate on open-source projects.",
+    "size": 60,
+    "reviews": 3300,
+    "ratingAvg": 4.2,
+    "downloads": 700000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1650 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/dwYrvcjP/Shop-Smart.jpg",
+    "title": "ShopSmart",
+    "companyName": "BuyMore Inc",
+    "id": 9,
+    "description": "ShopSmart transforms online shopping into a personalized, cost-saving experience. It compares product prices across multiple e-commerce platforms, highlights verified reviews, and alerts you to discounts in real-time. The app includes wishlists, cashback programs, and AI-based recommendations that learn your preferences. With secure payment gateways and an intuitive design, ShopSmart makes buying what you love easier, faster, and safer than ever.",
+    "size": 46,
+    "reviews": 4200,
+    "ratingAvg": 4.3,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 260 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 1930 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DHHx2003/Foodly.png",
+    "title": "Foodly",
+    "companyName": "YumTech",
+    "id": 10,
+    "description": "Foodly delivers delicious meals from your favorite restaurants straight to your doorstep. It offers real-time delivery tracking, smart order customization, and AI-based cuisine suggestions. You can explore nearby eateries, pre-order meals, or schedule deliveries for later. Foodly partners with trusted restaurants to ensure hygiene, quality, and taste. With reward points and lightning-fast delivery options, Foodly redefines convenience in dining.",
+    "size": 70,
+    "reviews": 13500,
+    "ratingAvg": 4.6,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3400 },
+      { "name": "5 star", "count": 8200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nphMBL9/EduVerse.jpg",
+    "title": "EduVerse",
+    "companyName": "LearnCore",
+    "id": 11,
+    "description": "EduVerse is an interactive learning platform offering thousands of courses across technology, business, design, and personal growth. Each course includes videos, quizzes, and projects to reinforce learning. With AI-based recommendations, EduVerse helps users build personalized study paths. Students can earn certificates, join live mentor sessions, and participate in global discussion boards. The app also offers progress analytics and offline course downloads, making education flexible and accessible from anywhere in the world.",
+    "size": 85,
+    "reviews": 9800,
+    "ratingAvg": 4.7,
+    "downloads": 1600000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 320 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 2900 },
+      { "name": "5 star", "count": 5670 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RT9vLYcK/Weather-Now.png",
+    "title": "WeatherNow",
+    "companyName": "SkyTech",
+    "id": 12,
+    "description": "WeatherNow provides hyper-accurate weather forecasts powered by satellite data and AI prediction models. It offers live radar maps, air quality updates, and severe weather alerts. Users can set custom notifications for temperature changes or storm warnings. The app’s sleek design includes widgets, sunrise/sunset trackers, and a dynamic radar animation. Whether you're planning a picnic or a cross-country trip, WeatherNow keeps you one step ahead of the weather.",
+    "size": 42,
+    "reviews": 7800,
+    "ratingAvg": 4.5,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 4470 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/C33nsdK0/Budget-Buddy.png",
+    "title": "BudgetBuddy",
+    "companyName": "FinMate Solutions",
+    "id": 13,
+    "description": "BudgetBuddy is a financial management tool that simplifies budgeting and expense tracking. It automatically categorizes transactions, visualizes spending habits, and helps users set achievable savings goals. The app supports multiple currencies, recurring bill reminders, and secure data encryption. You can sync with your bank accounts or manually log cash transactions. With AI-driven insights, BudgetBuddy helps you take control of your finances and make smarter money decisions effortlessly.",
+    "size": 34,
+    "reviews": 6200,
+    "ratingAvg": 4.4,
+    "downloads": 890000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 450 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 3390 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RTT8z3WX/BookNest.png",
+    "title": "BookNest",
+    "companyName": "Readify Labs",
+    "id": 14,
+    "description": "BookNest is a digital reading paradise that brings millions of eBooks, audiobooks, and magazines into one elegant platform. Customize your reading experience with adjustable fonts, dark mode, and bookmarking tools. The app syncs progress across all devices, allowing you to pick up right where you left off. It also offers author insights, curated reading lists, and AI recommendations based on your interests. Whether you love classics or modern bestsellers, BookNest turns every page into a journey.",
+    "size": 58,
+    "reviews": 4700,
+    "ratingAvg": 4.6,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 1400 },
+      { "name": "5 star", "count": 2560 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/dJj8tcM8/HomeSync.png",
+    "title": "HomeSync",
+    "companyName": "Smartify Systems",
+    "id": 15,
+    "description": "HomeSync connects and manages all your smart home devices from a single dashboard. Control lights, thermostats, cameras, and appliances remotely with one tap. It supports voice commands via Alexa, Google Assistant, and Siri. HomeSync also offers automation rules—like turning off lights when you leave or adjusting temperature based on time of day. With advanced security encryption and device health monitoring, HomeSync brings comfort, efficiency, and peace of mind to modern living.",
+    "size": 76,
+    "reviews": 5500,
+    "ratingAvg": 4.5,
+    "downloads": 720000,
+    "ratings": [
+      { "name": "1 star", "count": 190 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 430 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 2630 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Y4T0hzkk/GameZone.png",
+    "title": "GameZone",
+    "companyName": "PlayHive",
+    "id": 16,
+    "description": "GameZone is the ultimate gaming hub that brings together thousands of free and premium mobile games in one platform. Discover trending titles, compete in tournaments, and track achievements with friends. The app also features live leaderboards and AI-based game recommendations. With cloud saves and performance optimization, GameZone ensures smooth gameplay even on low-end devices. Stay connected to the gaming world through news updates, community chats, and exclusive in-app rewards.",
+    "size": 120,
+    "reviews": 14300,
+    "ratingAvg": 4.7,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1100 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 9400 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/QjtTv3zZ/PetPal.png",
+    "title": "PetPal",
+    "companyName": "HappyPaws Co",
+    "id": 17,
+    "description": "PetPal helps you take better care of your furry friends with reminders for vet visits, feeding schedules, and vaccination records. The app connects pet owners with local vets, groomers, and pet-friendly parks. It includes a pet diary, photo gallery, and a lost-pet alert feature using community-based search. Whether you have one pet or many, PetPal makes pet parenting simple, organized, and joyful.",
+    "size": 48,
+    "reviews": 2300,
+    "ratingAvg": 4.6,
+    "downloads": 560000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1270 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/q3ZKCTTK/LangGo.png",
+    "title": "LangGo",
+    "companyName": "GlobalLingo",
+    "id": 18,
+    "description": "LangGo is an AI-powered language learning app that makes mastering new languages engaging and practical. It offers bite-sized lessons, pronunciation practice with speech recognition, and interactive conversations with virtual tutors. The app includes vocabulary games, cultural tips, and real-world scenarios to improve fluency. With over 20 languages available, LangGo adapts to your learning pace and keeps you consistent through daily challenges and progress milestones.",
+    "size": 62,
+    "reviews": 7700,
+    "ratingAvg": 4.8,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 4840 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Lh8G92tZ/RideOn.png",
+    "title": "RideOn",
+    "companyName": "UrbanMove",
+    "id": 19,
+    "description": "RideOn is a next-generation ride-sharing and mobility app that connects riders with drivers instantly. It features transparent pricing, multiple payment options, and live tracking for safety. RideOn also supports shared rides, electric scooters, and bike rentals. The app rewards eco-friendly choices with green points redeemable for discounts. With AI route optimization and responsive customer support, RideOn makes daily commuting seamless and sustainable.",
+    "size": 78,
+    "reviews": 11200,
+    "ratingAvg": 4.5,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 340 },
+      { "name": "2 star", "count": 460 },
+      { "name": "3 star", "count": 880 },
+      { "name": "4 star", "count": 3400 },
+      { "name": "5 star", "count": 6120 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/7t6wng34/CalmWave.png",
+    "title": "CalmWave",
+    "companyName": "Serenity Labs",
+    "id": 20,
+    "description": "CalmWave combines relaxation, focus, and wellness in one soothing experience. It offers guided meditations, white noise, and ambient sounds to help you unwind. The app includes mood journaling, breathing exercises, and customizable relaxation timers. Users can track stress levels and receive mindfulness reminders throughout the day. With its elegant interface and expertly designed sound library, CalmWave helps you restore balance in a fast-paced world.",
+    "size": 54,
+    "reviews": 6400,
+    "ratingAvg": 4.7,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 170 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 3800 }
+    ]
+  }
+]
+
