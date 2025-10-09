@@ -1,13 +1,14 @@
 import logoImg from "../../assets/logo.png"
 import { TiThMenu } from "react-icons/ti";
 import { FaGithub } from "react-icons/fa";
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
+import './navBar.css';
 
 const NavBar = () => {
     const Links = <>
-        <Link to='/'><li className='m-2'>Home</li></Link>
-        <Link to='/apps'><li className='m-2'>Apps</li></Link>
-        <Link to='/installation'><li className='m-2'>Installation</li></Link>
+        <NavLink to='/'><li className='m-2 font-semibold'>Home</li></NavLink>
+        <NavLink to='/apps'><li className='m-2 font-semibold'>Apps</li></NavLink>
+        <NavLink to='/installation'><li className='m-2 font-semibold'>Installation</li></NavLink>
     </>
     return (
         <div className="navbar bg-base-100 shadow-sm bg-white">

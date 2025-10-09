@@ -1,6 +1,7 @@
 import { FaGooglePlay } from "react-icons/fa";
 import { FaAppStoreIos } from "react-icons/fa";
 import heroImg from "../../assets/hero.png"
+import { Link } from "react-router";
 
 const Banner = () => {
     return (
@@ -10,8 +11,8 @@ const Banner = () => {
                 <h1 className="text-5xl"><span className="text-[#9F62F2]">Productive</span> Apps</h1>
                 <p className="text-[#627382] text-sm font-light">At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.<br></br> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
                 <div className="flex gap-5 justify-center ">
-                    <button className="btn bg-white"><FaGooglePlay /> Google Play</button>
-                    <button className="btn bg-white"><FaAppStoreIos /> App Store</button>
+                    <Link to="https://play.google.com/store"><button className="btn bg-white"><FaGooglePlay /> Google Play</button></Link>
+                    <Link to="https://www.apple.com/store"><button className="btn bg-white"><FaAppStoreIos /> App Store</button></Link>
                 </div>
                 <div className="flex justify-center items-center">
                     <img src={heroImg} alt="" />

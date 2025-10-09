@@ -1,8 +1,10 @@
+// import { useLoaderData } from "react-router";
 import InstallationCard from "./InstallationCard";
 
 
 
 const Installation = () => {
+    // const data = useLoaderData();
     return (
         <div>
             <div className='py-15 space-y-2'>

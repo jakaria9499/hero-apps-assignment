@@ -6,6 +6,7 @@ import Apps from "../pages/Apps/Apps";
 import Installation from "../pages/Installation/Installation";
 import AppNotFound from "../pages/AppNotFound/AppNotFound";
 import AppDetails from "../pages/AppDetails/AppDetails";
+import Loading from "../component/Loading/Loading";
 
 const router = createBrowserRouter([
     {
@@ -26,19 +27,16 @@ const router = createBrowserRouter([
             },
             {
                 path: "/installation",
-                Component: Installation
-            },
-            {
-                path: "/error",
-                Component: AppNotFound
-            },
-            {
-                path: "/error404",
-                Component: PageNotFound
-            },
-            {
-                path: "/details/:id",
                 loader:()=>fetch('/app.json'),
+                Component: Installation
+            },{
+                path:"loading",
+                Component: Loading
+            },
+            {
+                path: "/apps/:id",
+                loader:()=>fetch('/app.json'),
+                errorElement: <AppNotFound></AppNotFound>,
                 Component: AppDetails
             }
         ]
