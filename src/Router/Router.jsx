@@ -16,10 +16,12 @@ const router = createBrowserRouter([
             {
                 index: true,
                 path: "/",
+                loader:()=>fetch('/app.json'),
                 Component: Home
             },
             {
                 path: "/apps",
+                loader:()=>fetch('/app.json'),
                 Component: Apps
             },
             {
@@ -35,7 +37,8 @@ const router = createBrowserRouter([
                 Component: PageNotFound
             },
             {
-                path: "/details",
+                path: "/details/:id",
+                loader:()=>fetch('/app.json'),
                 Component: AppDetails
             }
         ]

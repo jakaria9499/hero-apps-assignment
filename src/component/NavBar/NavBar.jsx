@@ -19,14 +19,14 @@ const NavBar = () => {
                     <ul
                         tabIndex={0}
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        <div abIndex={0} role="button">
+                        <div>
                             {Links}
                         </div>
                     </ul>
                 </div>
                 <Link to="/" className="flex items-center ml-6 max-sm:ml-2">
                     <img className="h-8 mr-2" src={logoImg} alt="" />
-                    <a className=" text-xl">HERO.IO</a>
+                    <span className=" text-xl">HERO.IO</span>
                 </Link>
                 
             </div>

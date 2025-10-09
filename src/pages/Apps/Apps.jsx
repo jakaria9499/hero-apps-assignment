@@ -1,7 +1,9 @@
 import { CiSearch } from "react-icons/ci";
 import AppCard from "../AppCard/AppCard";
+import { Link, useLoaderData } from "react-router";
 
 const Apps = () => {
+    const data = useLoaderData();
     return (
         <div>
             <div className='py-15 space-y-2'>
@@ -18,14 +20,9 @@ const Apps = () => {
                 </div>
             </div>
             <div className="mb-5 lg:px-10 max-lg:px-2 grid grid-cols-4 gap-4 max-lg:grid-cols-3 max-md:grid-cols-2 max-sm:grid-cols-1"> 
-                <AppCard></AppCard>
-                <AppCard></AppCard>
-                <AppCard></AppCard>
-                <AppCard></AppCard>
-                <AppCard></AppCard>
-                <AppCard></AppCard>
-                <AppCard></AppCard>
-                <AppCard></AppCard>
+                {
+                    data.map(singleData=> <Link to={`/details/${singleData.id}`}><AppCard singleData={singleData} key={singleData.id}></AppCard></Link>)
+                }
             </div>
         </div>
     );
