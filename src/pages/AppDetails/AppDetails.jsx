@@ -4,6 +4,7 @@ import ratingIcon from '../../assets/icon-ratings.png'
 import reviewIcon from '../../assets/icon-review.png'
 import { useLoaderData, useParams } from 'react-router';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, Legend, CartesianGrid, ResponsiveContainer } from 'recharts';
+    
 
 const AppDetails = () => {
     const {id} = useParams();
@@ -11,10 +12,33 @@ const AppDetails = () => {
     const dataJson = useLoaderData();
     const singleApp = dataJson.find(app => app.id=== appId);
     const {image, title, companyName, downloads, ratingAvg, reviews, size, ratings, description} = singleApp;
-    const [local, setLocal] = useState([]);
-    const handleInstall =(singleAppId)=>{
-        setLocal([...local, singleAppId]);
+    const getLocal = ()=>{
+        return (JSON.parse(localStorage.getItem("app")));
+    }
+    const [local, setLocal] = useState(getLocal());
+    if(local===null){
+        const a =1;
+        setLocal(0);
         console.log(local);
+    } 
+    const saveLocal = (singleAppId) =>{
+        const temApp = getLocal(); 
+        if(temApp!==null) {
+            const includeId=temApp.find(t => t === singleAppId);
+            if(!includeId){
+                temApp.push(singleAppId);
+                localStorage.setItem("app", JSON.stringify(temApp));
+            }
+        }
+        else{
+            localStorage.setItem("app", JSON.stringify([singleAppId]));
+        }  
+        setLocal(getLocal());  
+    }
+
+   
+    const handleInstall =(singleAppId)=>{
+        saveLocal(singleAppId);
     }
     
     
@@ -46,7 +70,7 @@ const AppDetails = () => {
                         </div>
                     </div>
                     <div>
-                        <button onClick={()=> handleInstall(id)} className="btn btn-success ">Install Now (<span>{size}</span>MB)</button>
+                        <button onClick={()=> handleInstall(id)} className="btn btn-success ">{local.find((i)=>i===id)?"Installed": `Install Now (${size} MB)`} </button>
                     </div>
                 </div>
                 
@@ -71,5 +95,6 @@ const AppDetails = () => {
         </div>
     );
 };
+
 
 export default AppDetails;
