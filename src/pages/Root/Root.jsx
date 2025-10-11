@@ -3,6 +3,7 @@ import NavBar from '../../component/NavBar/NavBar'
 import Footer from '../../component/Footer/Footer'
 import Loading from '../../component/Loading/Loading';
 import ScrollingTop from '../../component/ScrollingTop/ScrollingTop';
+import { ToastContainer } from 'react-toastify';
 
 
 const Root = () => {
@@ -16,6 +17,7 @@ const Root = () => {
             }
             <Outlet></Outlet>
             <Footer></Footer>
+            <ToastContainer />
 
         </div>
     );

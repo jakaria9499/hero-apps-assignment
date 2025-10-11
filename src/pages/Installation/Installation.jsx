@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import InstallationCard from "./InstallationCard";
 import { useLoaderData } from "react-router";
+import { toast } from "react-toastify";
 
 
 
@@ -14,6 +15,7 @@ const Installation = () => {
     },[local])
     const handleUninstall=(appId)=>{
         setLocal(local.filter((v)=>v!==appId));
+        toast.success("Uninstall Success!");
     }
     const fDJson=(d)=> data.filter(singleData => d.includes(singleData.id.toString()))[0];
     const handleSort =(p, ad)=>{
@@ -67,14 +69,14 @@ const Installation = () => {
 
                         <ul className="dropdown menu w-52 rounded-box bg-base-100 shadow-sm"
                         popover="auto" id="popover-1" style={{ positionAnchor: "--anchor-1" } }>
-                        <li><a onClick={()=>handleSort("Name","Asc")}>Name Ase</a></li>
-                        <li><a onClick={()=>handleSort("Name","Des")}>Name Des</a></li>
-                        <li><a onClick={()=>handleSort("Size","Asc")}>Size Ase</a></li>
-                        <li><a onClick={()=>handleSort("Size","Des")}>Size Des</a></li>
-                        <li><a onClick={()=>handleSort("Rating","Asc")}>Rating Ase</a></li>
-                        <li><a onClick={()=>handleSort("Rating","Des")}>Rating Des</a></li>
-                        <li><a onClick={()=>handleSort("Download","Asc")}>Download Ase</a></li>
-                        <li><a onClick={()=>handleSort("Download","Des")}>Download Des</a></li>
+                            <li><a onClick={()=>handleSort("Name","Asc")}>Name Ase</a></li>
+                            <li><a onClick={()=>handleSort("Name","Des")}>Name Des</a></li>
+                            <li><a onClick={()=>handleSort("Size","Asc")}>Size Ase</a></li>
+                            <li><a onClick={()=>handleSort("Size","Des")}>Size Des</a></li>
+                            <li><a onClick={()=>handleSort("Rating","Asc")}>Rating Ase</a></li>
+                            <li><a onClick={()=>handleSort("Rating","Des")}>Rating Des</a></li>
+                            <li><a onClick={()=>handleSort("Download","Asc")}>Download Ase</a></li>
+                            <li><a onClick={()=>handleSort("Download","Des")}>Download Des</a></li>
                         </ul>
                     </div>
                 </div>
@@ -83,7 +85,7 @@ const Installation = () => {
                 {
                     local.length?
                     local.map((appId)=>  <InstallationCard appId={appId} data={data} handleUninstall={handleUninstall}></InstallationCard>)
-                    : <div className="flex justify-center items-center h-60"> <p className="text-5xl font-bold italic disabled text-[#9ca1a3]">NO APP INSTALLED</p></div>
+                    : <div className="flex justify-center items-center h-60"> <p className="text-5xl max-sm:text-2xl font-bold italic disabled text-[#9ca1a3]">NO APP INSTALLED</p></div>
                 }
             </div>
         </div>

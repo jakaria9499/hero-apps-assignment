@@ -4,6 +4,7 @@ import ratingIcon from '../../assets/icon-ratings.png'
 import reviewIcon from '../../assets/icon-review.png'
 import { useLoaderData, useParams } from 'react-router';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts';
+import { toast } from 'react-toastify';
     
 
 const AppDetails = () => {
@@ -34,6 +35,7 @@ const AppDetails = () => {
    
     const handleInstall =(singleAppId)=>{
         saveLocal(singleAppId);
+        toast.success("Install success!");
     }
     
     
@@ -74,7 +76,7 @@ const AppDetails = () => {
                 
             </div>
 
-            <div className=' mt-10 w-full h-96 border-y-1 border-gray-200 p-10'>
+            <div className=' mt-10 w-full h-96 border-y-1 border-gray-200 p-8  max-sm:px-1'>
                 <h1 className='font-bold text-lg'>Ratings</h1>
                 <ResponsiveContainer width="100%" height="100%">
                     <BarChart  data={ratings} layout="vertical" >

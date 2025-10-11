@@ -6,7 +6,7 @@ import Apps from "../pages/Apps/Apps";
 import Installation from "../pages/Installation/Installation";
 import AppNotFound from "../pages/AppNotFound/AppNotFound";
 import AppDetails from "../pages/AppDetails/AppDetails";
-import Loading from "../component/Loading/Loading";
+
 
 const router = createBrowserRouter([
     {
@@ -37,6 +37,7 @@ const router = createBrowserRouter([
                 Component: AppDetails
             }
         ]
+        
     }
 ])
 
