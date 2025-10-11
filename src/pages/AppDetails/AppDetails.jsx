@@ -3,7 +3,7 @@ import downloadIcon from '../../assets/icon-downloads.png'
 import ratingIcon from '../../assets/icon-ratings.png'
 import reviewIcon from '../../assets/icon-review.png'
 import { useLoaderData, useParams } from 'react-router';
-import { BarChart, Bar, XAxis, YAxis, Tooltip, Legend, CartesianGrid, ResponsiveContainer } from 'recharts';
+import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts';
     
 
 const AppDetails = () => {
@@ -15,12 +15,7 @@ const AppDetails = () => {
     const getLocal = ()=>{
         return (JSON.parse(localStorage.getItem("app")));
     }
-    const [local, setLocal] = useState(getLocal());
-    if(local===null){
-        const a =1;
-        setLocal(0);
-        console.log(local);
-    } 
+    const [local, setLocal] = useState(() => JSON.parse(localStorage.getItem("app")) || []);
     const saveLocal = (singleAppId) =>{
         const temApp = getLocal(); 
         if(temApp!==null) {
