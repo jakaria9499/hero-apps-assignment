@@ -9,10 +9,10 @@ const Banner = () => {
             <div className="text-[##001931] font-bold text-center space-y-5 mt-10 px-2">
                 <h1 className="text-5xl">We Build</h1>
                 <h1 className="text-5xl"><span className="text-[#9F62F2]">Productive</span> Apps</h1>
-                <p className="text-[#627382] text-sm font-light">At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.<br></br> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
+                <p className="text-[#627382] text-sm font-normal">At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.<br></br> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
                 <div className="flex gap-5 justify-center ">
-                    <Link to="https://play.google.com/store"><button className="btn bg-white"><FaGooglePlay /> Google Play</button></Link>
-                    <Link to="https://www.apple.com/store"><button className="btn bg-white"><FaAppStoreIos /> App Store</button></Link>
+                    <Link to="https://play.google.com/store"><button className="btn shadow-lg"><FaGooglePlay /> Google Play</button></Link>
+                    <Link to="https://www.apple.com/store"><button className="btn shadow-lg"><FaAppStoreIos /> App Store</button></Link>
                 </div>
                 <div className="flex justify-center items-center">
                     <img src={heroImg} alt="" />

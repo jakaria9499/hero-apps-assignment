@@ -4,12 +4,11 @@ import TreadingApps from "../TreadingApps/TreadingApps";
 
 
 const Home = () => {
-    const data= useLoaderData();
+    const data= useLoaderData() ;
     return (
         <>
         <Banner></Banner>
-        <TreadingApps data={data}></TreadingApps>
-
+        <TreadingApps data={data} ></TreadingApps>
         </>
 
     );

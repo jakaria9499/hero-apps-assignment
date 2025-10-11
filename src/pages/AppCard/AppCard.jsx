@@ -5,7 +5,7 @@ import { FaRegStar } from "react-icons/fa";
 const AppCard = ({singleData}) => {
     const {image, title, downloads, ratingAvg} = singleData;
     return (
-        <div className="bg-white rounded-lg shadow p-3 space-y-1">
+        <div className="  shadow-lg rounded-lg shadow p-3 space-y-1">
             <img className="rounded-lg" src={image} alt="" />
             <h2 className="font-semibold">{title}</h2> 
             <div className="flex justify-between">

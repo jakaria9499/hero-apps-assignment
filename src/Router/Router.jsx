@@ -29,9 +29,6 @@ const router = createBrowserRouter([
                 path: "/installation",
                 loader:()=>fetch('/app.json'),
                 Component: Installation
-            },{
-                path:"loading",
-                Component: Loading
             },
             {
                 path: "/apps/:id",

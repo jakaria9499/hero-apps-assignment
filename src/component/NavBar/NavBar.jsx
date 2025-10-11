@@ -11,7 +11,7 @@ const NavBar = () => {
         <NavLink to='/installation'><li className='m-2 font-semibold'>Installation</li></NavLink>
     </>
     return (
-        <div className="navbar bg-base-100 shadow-sm bg-white">
+        <div className="navbar bg-base-100 shadow-sm ">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden ">
@@ -19,7 +19,7 @@ const NavBar = () => {
                     </div>
                     <ul
                         tabIndex={0}
-                        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow-lg">
                         <div>
                             {Links}
                         </div>

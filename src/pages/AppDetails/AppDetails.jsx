@@ -44,7 +44,7 @@ const AppDetails = () => {
                 <img className="h-64 " src={image} alt="" />
                 <div className="space-y-5 w-full  ">
                     <div>
-                        <h1 className="text-2xl font-bold text-[#001931] pb-1 max-md:pt-4">{title}</h1>
+                        <h1 className="text-2xl font-bold  pb-1 max-md:pt-4">{title}</h1>
                         <p className="text-[#627382] text-sm">Developed by <span className="text-[#632EE3]">{companyName}</span></p>
                     </div>
                     <div className="flex gap-5  border-t-1 border-gray-200 pt-3 w-full">

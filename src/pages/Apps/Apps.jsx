@@ -15,7 +15,7 @@ const Apps = () => {
         <div>
             <div className='py-15 space-y-2'>
                 <h1 className='text-4xl text-center font-bold'>Our All Applications</h1>
-                <p className='text-center text-sm font-light'>Explore All Apps on the Market developed by us. We code for Millions</p>
+                <p className='text-center text-sm font-normal text-[#627382]'>Explore All Apps on the Market developed by us. We code for Millions</p>
             </div>
             <div className="mb-3 lg:px-10 max-lg:px-2">
                 <div className="flex justify-between items-center">

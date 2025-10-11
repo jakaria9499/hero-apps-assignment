@@ -55,7 +55,7 @@ const Installation = () => {
         <div>
             <div className='py-15 space-y-2'>
                 <h1  className='text-4xl text-center font-bold'>Your Installed Apps</h1>
-                <p className='text-center text-sm font-light text-[#627382]'>Explore All Trending Apps on the Market developed by us</p>
+                <p className='text-center text-sm font-normal text-[#627382]'>Explore All Trending Apps on the Market developed by us</p>
             </div>
             <div className="mb-5 lg:px-10 max-lg:px-2">
                 <div className="flex justify-between items-center">
@@ -83,7 +83,7 @@ const Installation = () => {
                 {
                     local.length?
                     local.map((appId)=>  <InstallationCard appId={appId} data={data} handleUninstall={handleUninstall}></InstallationCard>)
-                    : <div className="flex justify-center items-center h-60"> <p className="text-5xl font-bold italic disabled text-[#e6edf1]">NO APP INSTALLED</p></div>
+                    : <div className="flex justify-center items-center h-60"> <p className="text-5xl font-bold italic disabled text-[#9ca1a3]">NO APP INSTALLED</p></div>
                 }
             </div>
         </div>
