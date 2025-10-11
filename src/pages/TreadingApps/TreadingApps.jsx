@@ -1,4 +1,3 @@
-import React from 'react';
 import AppCard from '../AppCard/AppCard';
 import { Link } from 'react-router';
 
@@ -11,7 +10,7 @@ const TreadingApps = ({data}) => {
             <div className='grid grid-cols-4 gap-4 max-lg:grid-cols-3 max-md:grid-cols-2 max-sm:grid-cols-1'>
                    
             { 
-                data.slice(0,8).map(singleData=><Link to={`/details/${singleData.id}`}><AppCard singleData={singleData} key={singleData.id}></AppCard></Link>) 
+                data.slice(0,8).map(singleData=><Link to={`/apps/${singleData.id}`}><AppCard singleData={singleData} key={singleData.id}></AppCard></Link>) 
             }
 
             </div>

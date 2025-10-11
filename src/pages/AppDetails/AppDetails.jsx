@@ -65,7 +65,10 @@ const AppDetails = () => {
                         </div>
                     </div>
                     <div>
-                        <button onClick={()=> handleInstall(id)} className="btn btn-success ">{local.find((i)=>i===id)?"Installed": `Install Now (${size} MB)`} </button>
+                        {
+                            local.find((i)=>i===id)?<button disabled onClick={()=> handleInstall(id)} className="btn btn-success ">Installed  </button>:
+                            <button onClick={()=> handleInstall(id)} className="btn btn-success "> Install Now {size} MB </button>
+                        }
                     </div>
                 </div>
                 
