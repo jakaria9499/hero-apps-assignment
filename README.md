@@ -21,7 +21,7 @@ HERO.IO is a web application designed to it helps users to find popular mobile a
     git clone https://github.com/jakaria9499/hero-apps-assignment.git
 2. Navigate to the project directory:
      ```bash
-    cd your-repo-name
+    cd hero-apps-assignment
 3. Install dependencies:
      ```bash
     npm install
